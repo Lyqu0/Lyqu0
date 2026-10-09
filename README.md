@@ -1,16 +1,20 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Lyqu0/Lyqu0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://i.pinimg.com/736x/88/15/12/881512c93c784cd733f22abb335affb8.jpg" width="100%" style="border-radius: 10px;" />
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🌸 About Me (~oωo~)
+
+```text
+╭─────────────────────────────────────────────────────────────╮
+│ 🎀 Nickname: lyquo                                          │
+│ 💻 Machine: Lenovo ThinkPad T490 🐾                         │
+│ 🐧 OS: Debian xfce                                          │
+│ 📜 Focus: Linux System Administration & Automation          │
+│ 🛠️ Stack: Bash Scripting, Python, CLI Tools                 │
+│ ☕ Fuel: Black Tea, Lo-Fi / Anime OSTs & Terminal Logs       │
+│ 🎯 Goal: DevSecOps / SysAdmin / DevOps                      │
+╰─────────────────────────────────────────────────────────────╯
