@@ -1,20 +1,18 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/736x/88/15/12/881512c93c784cd733f22abb335affb8.jpg" width="100%" style="border-radius: 10px;" />
+<img src="https://i.pinimg.com/1200x/1f/ff/0a/1fff0a3f07e5b53143f7ec9bc5ae62e6.jpg" width="100%" style="border-radius: 10px;" />
 
 </div>
 
 ---
 
-### 🌸 About Me (~oωo~)
-
 ```text
 ╭─────────────────────────────────────────────────────────────╮
-│ 🎀 Nickname: lyquo                                          │
-│ 💻 Machine: Lenovo ThinkPad T490 🐾                         │
-│ 🐧 OS: Debian xfce                                          │
-│ 📜 Focus: Linux System Administration & Automation          │
-│ 🛠️ Stack: Bash Scripting, Python, CLI Tools                 │
-│ ☕ Fuel: Black Tea, Lo-Fi / Anime OSTs & Terminal Logs       │
-│ 🎯 Goal: DevSecOps / SysAdmin / DevOps                      │
+│ Nickname: lyquo                                             │
+│ Machine: Lenovo ThinkPad T490                               │
+│ OS: Debian i3wm                                             │
+│ Focus: Linux System Administration & Automation             │
+│ Stack: Bash Scripting, Python, CLI Tools                    │
+│ Fuel: Black Tea                                            │ 
+│ Goal: SysAdmin                                              │
 ╰─────────────────────────────────────────────────────────────╯
