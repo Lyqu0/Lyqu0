@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/736x/88/15/12/881512c93c784cd733f22abb335affb8.jpg" width="100%" style="border-radius: 10px;" />
+<img src="https://ru.pinterest.com/pin/801359327475290188/" width="100%" style="border-radius: 10px;" />
 
 </div>
 
