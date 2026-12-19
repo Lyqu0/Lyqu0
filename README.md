@@ -13,6 +13,6 @@
 │ OS: Debian i3wm                                             │
 │ Focus: Linux System Administration & Automation             │
 │ Stack: Bash Scripting, Python, CLI Tools                    │
-│ Fuel: Black Tea                                            │ 
+│ Fuel: Black Tea                                             │ 
 │ Goal: SysAdmin                                              │
 ╰─────────────────────────────────────────────────────────────╯
